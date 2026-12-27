@@ -1,0 +1,57 @@
+{
+  "home": "readme.md",
+  "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra",
+  "example": "an open and closed cable case",
+  "purpose": "Take up spare cable in a two-piece case. Select a case by cable diameter, pattern and available wall space.",
+  "caption": "The open 5 × 5 case exposes the path between diagonal ports. The adjacent closed example shows four flush M3 countersunk heads.",
+  "check": "Check the real cable bend radius and plug size before routing it. The illustrated path uses the 4 mm cable option.",
+  "verify": "Match the port positions on both halves, confirm screw reach and inspect clearance where the route changes direction.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/",
+      "Example design"
+    ],
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

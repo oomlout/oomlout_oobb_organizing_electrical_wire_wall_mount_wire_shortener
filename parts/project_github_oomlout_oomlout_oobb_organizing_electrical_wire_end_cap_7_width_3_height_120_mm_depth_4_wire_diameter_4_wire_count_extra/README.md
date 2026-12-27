@@ -1,5 +1,9 @@
 # Case 7 x 3 / 120 mm / pattern 4 / 4 mm
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Size picker](https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener#choose-a-print) | [Print project](working.3mf) | [Layout STL](3dpr.stl) | [OpenSCAD](3dpr.scad) | [Label](label_oomp.svg)
 
 ![Case 7 x 3 / 120 mm / pattern 4 / 4 mm](3dpr_presentation.png)

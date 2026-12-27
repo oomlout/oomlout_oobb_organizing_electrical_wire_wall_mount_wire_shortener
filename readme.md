@@ -1,5 +1,19 @@
 # Wall-mounted wire shorteners
 
+<!-- workshop:start -->
+Take up spare cable in a two-piece case. Select a case by cable diameter, pattern and available wall space.
+
+[Example design](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/) · [Print project](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/working.3mf) · [Print layout](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/3dpr.stl) · [Offline guide](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/assembly/assembly_instructions.html) · [Assembly PDF](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![an open and closed cable case](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The open 5 × 5 case exposes the path between diagonal ports. The adjacent closed example shows four flush M3 countersunk heads.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check the real cable bend radius and plug size before routing it. The illustrated path uses the 4 mm cable option.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Store spare cable in a hollow case on a flat support. Start with a **case pair**. For a winding post see the [inline wire shortener](https://github.com/oomlout/oobb_part_holder_electronic_wire_shortener_organize_version_5).
 
 [![Open the 74 mm square case](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/3dpr_presentation.png)](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/)
