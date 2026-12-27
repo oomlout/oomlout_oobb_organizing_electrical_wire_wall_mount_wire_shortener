@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener/
   title: Wall-mounted wire shorteners
   featured: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra
   purpose: Take up spare cable in a two-piece case. Select a case by cable diameter, pattern and available wall

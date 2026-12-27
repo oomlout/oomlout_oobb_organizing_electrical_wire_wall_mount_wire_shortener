@@ -1,7 +1,7 @@
 # Case 5 x 5 / 60 mm / pattern 1 / 4 mm
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
