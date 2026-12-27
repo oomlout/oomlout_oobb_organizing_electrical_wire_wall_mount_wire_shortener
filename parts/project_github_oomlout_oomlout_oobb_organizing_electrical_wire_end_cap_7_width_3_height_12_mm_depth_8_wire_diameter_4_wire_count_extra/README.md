@@ -1,6 +1,8 @@
 # Case 7 x 3 / 12 mm / pattern 4 / 8 mm
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 

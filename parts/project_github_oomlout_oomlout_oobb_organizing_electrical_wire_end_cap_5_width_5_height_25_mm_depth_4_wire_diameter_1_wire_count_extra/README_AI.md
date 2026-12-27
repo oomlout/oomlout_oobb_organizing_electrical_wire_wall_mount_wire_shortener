@@ -39,7 +39,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Match the port positions on both halves, confirm screw reach and inspect clearance where the route changes direction.
+**Check the result** — Match the port positions on both halves, confirm screw reach and inspect clearance where the route changes direction. Check the real cable bend radius and plug size before routing it. The illustrated path uses the 4 mm cable option.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 2 indexed pieces](part_1/)
 <!-- workshop:end -->

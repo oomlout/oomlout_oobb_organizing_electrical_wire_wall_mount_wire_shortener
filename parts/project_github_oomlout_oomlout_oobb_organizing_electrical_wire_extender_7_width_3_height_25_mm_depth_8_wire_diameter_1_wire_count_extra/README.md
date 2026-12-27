@@ -1,6 +1,8 @@
 # Extender 7 x 3 / 25 mm / pattern 1 / 8 mm
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 
