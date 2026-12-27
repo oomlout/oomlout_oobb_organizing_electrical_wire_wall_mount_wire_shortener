@@ -1,0 +1,3510 @@
+project: OOBB wall wire shorteners
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 147
+files:
+- file: working.3mf
+  sha256: 2839945a98f18071a47450afa46f4f750a2de32ff96c72c45ff30ad19277bf7e
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 120 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - e838375ff94d67fce6b5f8f5fb780a23dac76079da605136ab798f2ecd98928d
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 120 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - ec24832241bd4f4c4b2cca884ab197d396f6213262c00980dc0b69bc2fe567c3
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 120 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - c5594430bac146aa5099a72becc41cdde9669b8f32de6d15b358b71ae80e1fdb
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 120 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - f1fe354729dafe68befb8d61391c02226949ff4d84b822c42e6d295be2c3a24a
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 120 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 8ab2f463e4dc099248a56126bbbac0776ed253198d7f839a43d630352cba2cea
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 120 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - c171b444e15314a0455ac6263c4fbcfa2872b1db872121951e88d33cbeef3a45
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 12 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 05c69b04328a34bd84d2f3a1f563a2ef0a12c7df0375c09b3ed2ca333ab427af
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 12 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 34d7a9690284f8a1e36a09092e6f6adbd8155afe97a790f00b8c06169bf8625d
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 12 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - ab9dc05116b08bd141f5a411b0607f57bd0c24f1b348e4cfbd3cd9f88139029a
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_2.3mf
+  sha256: 5ef7023fec504e8cf06add5848dc403bda72386c8f46f33a9e10950f7756ff75
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 12 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 7da71a9270053474168ac43f69fa2f9a9290185bcdff4d97cd2c6d23c18f3d4c
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 12 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - f31525b89db148775dfc42fd48633c5ac671416d4eec5a46ed21027f18e35b85
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 12 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 80a6a670477bb23ca3aa6a49715f89e6be13c3b30ed0d50416646b3f67598a1c
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 25 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 1f8cfd65bcddffb2342e3e297e0798b76a9596c57e069bf6864a10af95a09c29
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 25 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 2db2b1123196756784a46738021fca2ae0d38322db456554091b154e3fce1aa9
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 25 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - f87b5d71176ce3932f87e722ee01e13893e43042f8ec35482acfe5c4b1704eb3
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - e34d4abf8078093c1551b4b1ff69abe63b331b814ff3a9727927db1bd1057f46
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 25 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 65df28ea00b0569b61ac173921200e9814e98e2fad6cb3c48ec23761f431efed
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 25 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 4022a9ac5a4bd30a730575402cb582350a844776607e3a3b47c0586e534dac89
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_3.3mf
+  sha256: eb288b60477c7bce75736ff122a6fe860cb350ebdd8bbf6bea79c34de7eb85e0
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 60 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 436ac9191cd9d9acb132370049a5ea1abad42039894365a11321ae2ceb740267
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 60 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - fdc81df102f55df49a3d799b2f9118ecc2752161ae5631d295cecfe6b2600f13
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 60 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - f5c1bb2512039a62b51e01b2f8c53d39a41ecf0993dfe93beac51fc7b4ce8a72
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 5 x 5 / 60 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 750804cab1e8aadd4f7ab5d8e67554db7ae03c34c4c0d83883b68d962416c260
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 5 x 5 / 60 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 14f46c43606115fa9da3b4a36d68c4d76ba8592b3041f98b3a948c4ea6b3c0a5
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 5 x 5 / 60 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 39cc4d1d8d2e754110ecedaa6ae1c14a0dfe4a302d8a923cf95495156ca6e760
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 120 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 2bba6ab9d4c33bb3b82333ce356dbb52b94e8bdf6e9dfaba38b0b276e2cb2667
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 120 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 7a27de1a115bfe48e03e13838666d639af95e712e431623798ed06115fe49f19
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 120 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 015dc1778b8b9076d8dcf05170e13f52472e88b4b968b6252e59136a5c6fbe81
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_4.3mf
+  sha256: 78dfca4ad65495e39fed7b8e9dbbce777c47b309fa871e2d367a5acd0181e137
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 120 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 4576b511d47441c71bc81fc4fe17faa0b9d4804357794715a1b6cccb7d09f399
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 120 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 1b679a8d2e055af68f91f94c4a437475b10f3c6f2d3fdb125d3e69a77bd749cf
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 120 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 43d78c92d25c1a2c5e785bd584ee2bd7396092dc9cdd80a901fdb6bccbf432a6
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 12 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - d2c5963a9bc95cf4256a6f006fe5de4515bed95f28a372bb64b477ef8438f0f3
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 12 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - c51e6f1cb3d6ade30c7586f51155c844e43a47d3fae81c3ee4d3a1a583db717e
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 12 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - cbc18eaf354d87a456f12a5fc06234980fb6e0ab310157376bda36e55763eda7
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 12 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - c3aceea3ccaafd760b9acf3ba16e4cb9448c49b61f85c414cb832a35c4695b08
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 12 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 5e633cca1282d65221fcd45dab3d80d1587c0d94692356bdc74a91c34769425f
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 12 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 69152bd154d55134f638da0df0c12c7be87c82a963311ca6c7571bd4ba1f77da
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_5.3mf
+  sha256: a90ce86a4b95f2ac20c083928f092a1e09e915a751ff4f204458827b47196a99
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 25 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - c5d66b538eee1ff2fd98258a9fde53100c4500e3b729d29f11a0bcfcf55bd344
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 25 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 4b38e15dbd74532c086b986bf2f6a40b75d72b9fbba2e230d252c8ccdf3514d9
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 25 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 5a9f7b79ca7dd562606b507289aafd45c8e849d14d5d4b014d930059191b5aa1
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 45a6cd72ec945ae6f0b4121e20a9414c98356e91cc1e7cdd53b9c0c7eb6fe4a7
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 25 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 8b12b86c9f7a6e93c9c39766fab6d45b499c98e9d0959a5c85b45a9e8489d628
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 25 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 7ea89b2c686763bd8846c3e0c1f38199b88ebb472937ffaa6312bfd224ed5e2d
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 60 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 173322cfbb67cf8e293ed9ac218678f768665f6f6b74a33dc1aba3a51ff65125
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 60 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 96c71e5114ba4d119c289f63e4f32bfe4db7ab8f1bf6c37663ffa1fa14f72a45
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 60 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 68d615ef617aaff5032f9a75349d6a0080035b718e7d3d0fb9ea66fad37662a6
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_6.3mf
+  sha256: 7b5946b9af8edc637f2f7a161386524fe5f03d5929d2a745da76be6ba2121925
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Double 7 x 3 / 60 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - d248102e6f003997ba4bcacdfd572d86701ac327d302672a0012391035701657
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Double 7 x 3 / 60 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 6638f6c6a2bb7a53c4107b2a3b4aea61e3eccd366b5a8969deeb1394709b9544
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Double 7 x 3 / 60 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - fa4aa515ef7bc26c837893c8f3870bdd5e792689365f1e8a61e0bc46cfba85f1
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 120 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 252f86aa92b09178dcd21117f715ab6ab87dbcbade3a189e7dd6d4c289e15454
+    - 38ceb971b8dfc99f3c573b10274f017ffd1944729f71dc27efb61e4ef986a614
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 120 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - dfe86a1970f7828ce062fafe1ffcfd3d4dbbeaa84a691c0ea7ea8114fc02ff80
+    - 7c97a0b5e14e8c9d5497af451cec232f865071a1c05dbbfad3eb952abfbc614a
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 120 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - d77c64360f062e4f05f2603f8b7eb32eb4ea5e53faf4216eed32c943fe268920
+    - 548693cf9c984f085ab19a5e2f0ac46c52e901c75024fd4fefdfeae953ab7e4d
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 120 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - bcec7b6edd77fd8a9768d87bbab03c60322fac6ebe75770a4f7e0aeee34fe963
+    - 461aff927b85012d68da98537b0419ea5e65398cb7cb592bab149ff78d062cd2
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 120 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 8b40a00c50dcd2c3c603d68244651e3efbfd2cb4f60f0507b361b6a7c4521868
+    - bd1e3316b55f25db5a1a8d3cd9c5392f3814539b61aa1542809b2281d140a38a
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 120 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 118c9b375153171a39831dd1f4cb0fb62b5d30d78aff392780f9efc60cb8646b
+    - c62bd37bf6111b607df0fd6fcfbd951638b8f373441b5b07c982fd69c27b72a4
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+- file: working_7.3mf
+  sha256: 5e4ad7d8e4fe309df4d8fa4c92b3569770f71db6dcadbf38de0fabde2813828d
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 12 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - dcdc5ef96f84e662e95fe034f136764cb90259b457073156ac3596d474738b94
+    - 62aff8a89e74b89269648d68504a4c7af9fe5f99a570fa672b543adbfeae7b22
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 12 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 8af6c65f0949c8e98aaf0ab2fac88aa58cd1dd0746eced31d5ff01e112cab84b
+    - 93daeaf0c65bbfb3729611d15fcb544200eca7ac7a9e1da79b120c22cdc2cfb7
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 12 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 78528416880da999b1cd9228dbcb3f2c80871003818bed3effc8525c9bfacedd
+    - ca45242bfe84c4d173922194a55e519c884639122be8c05b864bd21c7525c98d
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 12 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - dcdc5ef96f84e662e95fe034f136764cb90259b457073156ac3596d474738b94
+    - 62aff8a89e74b89269648d68504a4c7af9fe5f99a570fa672b543adbfeae7b22
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 12 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - d1880f444f49404010d5e194d9ef8d8b0ba8bdee33a00fb4a6be84e636928d2c
+    - 16a167d55e486f16ec3493318761b7b56d693803fec39934e930b3f6717bfcfe
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 12 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - f47da4b0df3595d992993b23a20f5ad9d445b31741370aa123be3cf87b444fe9
+    - 6857733e9031142d5cdeb16311418c3fb067e9405d7c513a1ec7c26730fe3fb4
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 25 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 1989181f4a4b8c48e4a444a4f0602fa658d18859aa1c47699bb99afd7878510f
+    - 9545aa34c94ef1cfad7d228aeeac7492cc264926a10885f02b378049b7072582
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 25 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - eb7515faf6643c69f992a87c326784c865e5962fdb788d1b8e1114414eaf568a
+    - fa7c8ac14a26969e35c99864dfc9fd159ebcd0aa0a7466a4b923f13d71b8bc61
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 25 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 69dc632837a99e1fb05b6eac7f884bdd15c6c68b85c9a2eb1ca41c80411a0c40
+    - e3161c302082bb1a3d9e4bd3d34f0c1fd10ea2aceb5fce39529a2ace18486f3b
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+- file: working_8.3mf
+  sha256: 7e58ac29a76c3579bda4f56b539a83ce5571233065fef17504265678e1c7193b
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 5935924e049906089dd862c6721d5219521f147622ed14b93de88bb36c9a4cbb
+    - 3f5b68c54763bbb39569114d70ff1eaacce1d0ca5bac2f399df3ac7e0c3c887d
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 2
+    catalogue_plate: 65
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 25 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 7c0fa2edec7a504e997b4219e6018f5033bb1fb7697462f8054468c04d29e7c9
+    - f0938c8907d69caf228a16ae2112c759eb9621487cdc5bae37befe10807dae48
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 3
+    catalogue_plate: 66
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 25 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - ba6a8be3255741f1d7ed194d573e62f891c9323062482d762dbb417b12cab602
+    - 2ff0d63ab44815d7ce04a571c0581b611828ffdb516ae1fce5b3eb0f62e4d65e
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 4
+    catalogue_plate: 67
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 60 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 186d92e025da4a2eb308a5e16f4048577a0838a70d8099856e31148394b85ea8
+    - 94f71a4424acfc37abf92c7cb0544739ffc2c73315a7bfdec487c2a065c3bdb2
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 5
+    catalogue_plate: 68
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 60 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 5886618ca8dba76c64ffdcd09078f8e5165cc55e7e1e8762eb51223a041e562c
+    - 5350220033050be5d945cd97d666a48f23ffa6febf3bc8b87c22eda9c34c97a1
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 6
+    catalogue_plate: 69
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 60 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - e7a0f0a157de8be64603911b1e5fca502bb94ec8816f152b7447465a48273144
+    - 16dd7a3cf0369f37954285ec923150b46613816dc394407947106e846f8eb249
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 7
+    catalogue_plate: 70
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 5 x 5 / 60 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 4f28f74b66e8567a467db975f54066d2fc997a2b0c2e51a314793cf9b4cb3b4c
+    - c628d0034488e320632c42e94286ddb28153942d1877d74b830be906f3866185
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 8
+    catalogue_plate: 71
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 60 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - ac0a22b300aee3888979cffe497c44e97887865b26989ea318a64049f575613b
+    - d2d27a08a6c8b29ca43b96c0fcbc308aa0182209d16f148318b739598f1e9cdd
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 9
+    catalogue_plate: 72
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 5 x 5 / 60 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 477043eee8bed1da3e7ecae019d734988eec2fcba661253918aa4ae1b7e0a8d0
+    - fb7b17ca9b0966314e22ab585f182bfe9fc6ce3090bfe51d2e379c6a9cb839f8
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+- file: working_9.3mf
+  sha256: 3c6ed8bec88f3175149ccd008aff1012115ef95676a1bc48cdcba49803fb66df
+  plates:
+  - plate: 1
+    catalogue_plate: 73
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 120 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 7d8859ec5a09cd6a54431b82eb668f27207769410c31941fd7890224190ae90c
+    - a6588b233be9de8f10796d1cf5f48cd9f8b6c5b24df420d2571a6c642a21aaaf
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 2
+    catalogue_plate: 74
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 120 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 20f4dc4987cc4634f413e68825231d3934e383860fd4cdd0e12b4b796fa80cf0
+    - 6150ba9f0cfb2b9ed560ff1785464d0cc6f060ee0bd5809f6cee6756a350e086
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 3
+    catalogue_plate: 75
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 120 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 70006e35b2f1b3ad3ee3d1ebd142612251a87bbfca9fbbf0225b8e62c099c574
+    - 396b274f1bb3996b41f2e63ff0ed804443ea0916402dac9cb47a294d027f40a4
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 4
+    catalogue_plate: 76
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 120 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 1956d2ce09e3efbdeb788e87134377009d230c40af46ff15a8b0f783952d2d03
+    - 0cb40c0d91730c2642570366e15b7ffda545a130549f133b52cae9e58e448d9c
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 5
+    catalogue_plate: 77
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 120 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 46f74d9fb1f4b2cffd44ffaf289e8affe35196d34fa987648481c15d30e8b707
+    - ebbde09187f104dce59b5ecaf1fa7c021230f4f698b95a550e6a1065d3a3b2a2
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 6
+    catalogue_plate: 78
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 120 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 748ccccb911dedfaf7510bc05db8113d315271f2c2322aa08ef384ae121ab038
+    - 930ae07f7fb01e875cfdc023f88adfc0977d37a0f9c0e0a7ccb8732dd244c908
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 7
+    catalogue_plate: 79
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 12 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 49ca302eb6c93feae7ea5c4ed25aafeb3f0220cb8dfbf4e59e3dcb07fdf6fcd5
+    - 48f10329c5f7c2cbfa82374f52623c0b5df7a0fbd2c73be8c46184d8e965aae4
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 8
+    catalogue_plate: 80
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 12 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - d3e429c050746b7cfcd1e8441c1c9b46b10f744ee1cca529ccfdc26977abbe2c
+    - 4288821d05bd376fe6ef045c9e545ab983530fed67ab3e1eaebf5c32ce5c3c57
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 9
+    catalogue_plate: 81
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 12 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 512f8351541d6f5b5af13c9875f38c2e50809bc10fc99f6eb2939660a5c143cb
+    - b138acffeb8ae68df57803ddaa2f4006013e596b34ba719e834e74156e7e231b
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+- file: working_10.3mf
+  sha256: 8c0d631c5a7b09e4f9b5274da9cf7846bb2256f45a2f79f77cd1fc2a3b1fa205
+  plates:
+  - plate: 1
+    catalogue_plate: 82
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 12 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 49ca302eb6c93feae7ea5c4ed25aafeb3f0220cb8dfbf4e59e3dcb07fdf6fcd5
+    - 48f10329c5f7c2cbfa82374f52623c0b5df7a0fbd2c73be8c46184d8e965aae4
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 2
+    catalogue_plate: 83
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 12 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 3843527fb09f73115cddef787695ea3b08d1bc8a3f838590de01450b9e3ebd88
+    - b1c3e969614790e118324519e4aad915343913d9736c2ff79443ca786f948994
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 3
+    catalogue_plate: 84
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 12 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 13c659e68fcd179fb43c9aff8cb5f8c3a5e04126f0c2e85904c22ca8e25467c3
+    - 9ffd46543c94a2f2aed7070f79f9f201db1ece46d05f73e415e2b8487258eb9c
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 4
+    catalogue_plate: 85
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 25 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - e5af3074cf75ff6196c16ccbf4a0fc365c14ea954490d500dbedc1ad010fb80b
+    - 8477d96e2a04dfa6624d4290188fdc15b2e7ab2d41d6328c906f29600f39abf0
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 5
+    catalogue_plate: 86
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 25 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - c9a12e31808c90e7f0e0576ab1ff58a96ea38c7d5269cbc1488109a9b1be3528
+    - b91aaca0b50a3650dd0c6f0d1182059a38e81463d09675eee73a04191f6634f4
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 6
+    catalogue_plate: 87
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 25 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 75675bb476325d47e1e49f31c59dc960ebcdb0475a47d0ebc2d7c0e80b2834d0
+    - 8cd40da1037c61e12a7d7ccbb2cfe3fc70c5b187c4519dd39cb8a53e22b6339a
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 7
+    catalogue_plate: 88
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - e4d04ee4a10f026598822e55734a06d597756bda60ffc9ce47869d3f3903eda3
+    - 503d41d9e0696d8487890dd4e0977b16a9029c80e71212aefd3a32ad93a0fcbd
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 8
+    catalogue_plate: 89
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 25 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 997b894294ce6eaf65a0702258be60b0c96e07a1918d9296364dd46d158045a8
+    - 9fa184e60d2e2e42f3989f2ea3c2a1e6e91549d7c0b1453ce0eef69129ba815c
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 9
+    catalogue_plate: 90
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 25 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 252e930048d26f607aceb0dcd6261a0c809638375a6eee1709cbc165bb0fc292
+    - acf79aea7728058559fb5960d311023aca575b5ff15e0fc283d373f5599282b3
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+- file: working_11.3mf
+  sha256: f70c02bea815e8a49edae8f4cc07915d7080c08cd1ff1cbe8b02dd1316d2eaa8
+  plates:
+  - plate: 1
+    catalogue_plate: 91
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 60 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - f447e50cd30c8b919934cf72ea6727b8902a5eab71e40a2009469379118ff3e1
+    - ce8e3b7fafcbbbeab2af9519eac7665735adc62d3a8baa62f0440a904ae58ca0
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 2
+    catalogue_plate: 92
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 60 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - a50ddee1c16f07d6b65faa2c34a803d89005455ea4d8ad8c3eb21bfc6d773033
+    - 0562a1a16397b5896b5fb58b4afe5cf6fcceb5a2868c9fe2d14c01fa0e31285f
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 3
+    catalogue_plate: 93
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 60 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - fcf7fea30e96116545d7fe034f2f00de31cdee6941330c8555e27d489f7044a4
+    - 892d502037c4d06cc0ca4cb3fa626d29a9a71e23d1db7c8c948417c8d7c87f43
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 4
+    catalogue_plate: 94
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 60 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 28c1f2a460677e803bd194c3533f72d976680f0538a384b238a99e45ae76076a
+    - a18678364bab485750b8ec8a24c80febced92879d8956ed123768b3ce5e92285
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 5
+    catalogue_plate: 95
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Case 7 x 3 / 60 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 2ed4b15fced577008f7f8f0b52bd6060a54ffe0dfdfbc7bd03dcce95717d526e
+    - f6fb15fe3093b6b6834b7069c63154fe0eb183a58f149356165441cbe62473e9
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 6
+    catalogue_plate: 96
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Case 7 x 3 / 60 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 5e250d32fa7522a307cf089aa7569b2e00df98f858ffe8f49d7066170dfcf5ee
+    - d15b62bea91ed60389bc30d1677d22d7e3442e0a831ee66476a19a5ca5616d00
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+  - plate: 7
+    catalogue_plate: 97
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 120 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 417541556d93e5ad524f127d504944fd9c466a8fab83f0a7b362c49f08989c21
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 98
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 120 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 6e1981aaf370d8601a1cad7a320684fffe149a70b3e32ae30604db7b6a99c56b
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 99
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 120 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 3112d88ba5bc0a8f57318b5ed80cb3297c0c2eb0396222efb7b0afae9ce17656
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_12.3mf
+  sha256: 62d2b9cadc03c4bda9b9f72255771e41e3a735d7794a5bd15c8b8f04bc7e48ae
+  plates:
+  - plate: 1
+    catalogue_plate: 100
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 120 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 12bba85ff8be472b894ab0bdf581fafe5e07a5301ec3f1577c96c1a111b461a5
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 101
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 120 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 0730414e631459d79c4f63171b56b9a05db20c470108078c486e57b16bd162fd
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 102
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 120 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - b12ebd8d80ae6a38aa0809ed9f59c09fce11b893498efa2a227ab25aeaf9e2d3
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 103
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 12 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - a6a624230fce1e866ce929207ce153c3cb4292fae0d0cb57861f94a0b7a0061c
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 104
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 12 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 4047eec5522626c2bcaaab00fccf258dc628f49e86443133902e3ee5d63e9c28
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 105
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 12 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 9b73df73049bb152bcea61fb169a7107c97cac5c26e2ee77360d9cedd1829a26
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 106
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 12 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 6d0641ec5b47ec145e31598d4865ebc26db408f43ff00ee6fc1358e61f756585
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 107
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 12 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 232d80653d057a32ead097ec36efe6344c86b8c30928d9a660befb002058f110
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 108
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 12 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 6544dd723d2452650d2c7060a3f03999acea4676ed3333001ffd8ec3e172af62
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_13.3mf
+  sha256: aa30d356d8a3912341c7cb9175837f82cfeae0ee940aea3aa1778f653f971ca2
+  plates:
+  - plate: 1
+    catalogue_plate: 109
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 25 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 3f87cd9c47f8fbae79c00a99db33892b4c9595e3235c195f4248e9c02fc1a260
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 110
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 25 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 1ac2ff4919fddf199baa3d846cb9261efad93dc8acba32317398c080f4d565a4
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 111
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 25 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - cf95cbe9fd6468062caf7f6fa186b1839d9648de1b0f2b7440a8420ba0f81a77
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 112
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 0cb5bbbd57b4062fad95286c63527409cf6c8f4d4ea1060f5beebd525aec7a51
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 113
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 25 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 2169f0f16863c11fd4ceba407ccbb27cf889beaad7b26edb418c5fb7cc0dcd06
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 114
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 25 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - a6a749e6395196e0ef9e191417e125a725ed6bf6828b9d0f9cb05d9af83367ef
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 115
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 60 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 0b948de71b298c78e6becb8ec9e9e0d03008282480d3cfe6544da010e0d6d0b1
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 116
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 60 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - c25061adefe01fc4a1a4cea57f0bb29b10d43106e5bcc8b03d33b988ff510995
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 117
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 60 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 67d6ae4bdaf5890811d0e6c53e017545247e1f4463b5ea4ce573921a05a80d69
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_14.3mf
+  sha256: 792caa5e64b8979191faa630aeb1449ea471ee4da6cbf97fcccf3b402d85d094
+  plates:
+  - plate: 1
+    catalogue_plate: 118
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 5 x 5 / 60 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 3859e71fce3913eebe764e6543f22bf8567f18a1c933243221772a9f192b8f68
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 119
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 5 x 5 / 60 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - ba33e30e448adc15f3652ac8380a7e168e9be87ad159968ed1f934a741563acd
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 120
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 5 x 5 / 60 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 0db2e4fcb1ebff61e2f9c631acaaa5c638bca4f4f72174e08a1ca65ae5444684
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 121
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 120 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - d6bbbb5d0596a26290ed7eb468c5f5aaa975da0a69e1f30c55e2e4344444f715
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 122
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 120 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 8789fd55846e22765bd95ddc9de4c95fad707e5cf67623a90aeaa1b30a93cecd
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 123
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 120 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - e0751414003d18c4cb1515ea59f5bf94d05f39886e86be5ba780c1e058f102f0
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 124
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 120 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 94008c117a19bb680d9df7aa9934a22e1b1b7650377764b075eaa63e6a672185
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 125
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 120 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 4db9dcd2b76861f6e8cf5ac873bbb1429a1938111026aa41852151ae90f7bc3b
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 126
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 120 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_120_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 703746195c2ee98a82f032ca5ebf541222e986105c395b1235437f9f08f3061f
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_15.3mf
+  sha256: 46906ff306fe9f6f0a5ca22734957f1ee9dafffbbfb9b622ccc3685df06fea03
+  plates:
+  - plate: 1
+    catalogue_plate: 127
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 12 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 62d3f10bb54877550c4c0c4141b4c415794aab3d42d40c4fe49778572dbfe406
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 128
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 12 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - ff4e3e987881b47d153af04d620a048337aa16a4b98bbad3a4802d133a8e775a
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 129
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 12 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - d227cb89da7a0a7afc706e094d7d7794f1113ab1fed419975a4257fc62a19bf0
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 130
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 12 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - a9a34f33c4e69282b25a909af2e989cf190fc827f8da8a0329394ef0c37f9bcb
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 131
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 12 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - b9d5f87b69ce31e2ac377304adfb03b92c173a20f37023f50989d36367586b68
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 132
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 12 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 1b756e5ec2cc3e17770c3e8dcd3e5357c2926235a62c600c4c8bcaadae9f48b2
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 133
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 25 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - da2d853b7f079bcc0b6d98d3e9d0b2559a72f81ecf844215f6b76601d9524194
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 134
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 25 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 930f97bf0f52c2bc0154ce233627529d5a4823c3621e14cc051e3d861f548856
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 135
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 25 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - c7291f3a02dce45140c54da2daf5ee6e35d47f1bf22100ac1df120150e86da61
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_16.3mf
+  sha256: 49da402c29eef748fe16052f114640f792547a5e01bb87cb915dc93188aedd61
+  plates:
+  - plate: 1
+    catalogue_plate: 136
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - fb7e8fc132edf605fa830305bb9cda93a5184b7a04b12035c658865dc372ad0c
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 2
+    catalogue_plate: 137
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 25 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - a47a43c7f6d63c873d09d7648457191c345619c1a11fe6a7172ce6402bba7945
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 3
+    catalogue_plate: 138
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 25 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 2d3f20dbab0383278a7cdd0b62121c233bbb673eba8460144d86b8e643e1ba65
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 4
+    catalogue_plate: 139
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_4_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 60 mm / blank / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_4_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 238602b00574c28ca1c0a49299b400319437d6a817c2c3920ea10ea94b971364
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 5
+    catalogue_plate: 140
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 60 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - cc9089223234ac4721106cf7db3739b754f20373a21321e537a8c49ef2d8d247
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 6
+    catalogue_plate: 141
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_4_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 60 mm / pattern 4 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_4_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 6f57a8994d8a1173550b75b7a17abcffc613bbcd2d927ce3ea5db9fb98787381
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 7
+    catalogue_plate: 142
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 60 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 476efab2836446c1961e29f53b2058addb0705cdc3e766940fbb958ab1bf2beb
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 8
+    catalogue_plate: 143
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+    name: Extender 7 x 3 / 60 mm / pattern 1 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 167ed0490ff84e635a1af7aaef4dcb87b1c3b1998090a200d816f1b257e33a58
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+  - plate: 9
+    catalogue_plate: 144
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_8_wire_diameter_4_wire_count_extra
+    name: Extender 7 x 3 / 60 mm / pattern 4 / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_60_mm_depth_8_wire_diameter_4_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - 08244b1e69faaab858fffa11e7971a5052db8dd1f0f7b934650a04cb1ab8bb10
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+- file: working_17.3mf
+  sha256: 3d42b66946c9fe3d9d3fb82c31cb75f6d31d936bdec67531c72b00b1ba9c599a
+  plates:
+  - plate: 1
+    catalogue_plate: 145
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_5_id_8_od_extra
+    name: Split insert for 4.5 mm cable
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_5_id_8_od_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_5_id_8_od_extra/part_2/3dpr.stl
+    source_sha256:
+    - 9500d9e4d09ddc3361fe3395bb9fddcb7ac1060fe9b40774153db2edd1f7803a
+    - 6a02cf574d779d65e157c29598a865a32330c7168204650b92b26fa1c4113b25
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both halves split face down. Check the small bore and thin wall.
+  - plate: 2
+    catalogue_plate: 146
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_id_8_od_extra
+    name: Split insert for 4 mm cable
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_id_8_od_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_id_8_od_extra/part_2/3dpr.stl
+    source_sha256:
+    - 5845723180a4527de37c04a89587a0b290e4370f81a41f25b24d5f03c6a7da10
+    - 3c11d4db38d73e595584ae88a5b846be874edc73bbca3acffe57de1d0596dad5
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both halves split face down. Check the small bore and thin wall.
+  - plate: 3
+    catalogue_plate: 147
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_5_id_8_od_extra
+    name: Split insert for 5 mm cable
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_5_id_8_od_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_5_id_8_od_extra/part_2/3dpr.stl
+    source_sha256:
+    - b3bc4ac28c5505eff91514c41de8b8c7f0cd411e4040d6726b76ff96169b2bbe
+    - b7c93cae1336e4f59e9409a437d6a0178859dd614a02ac0db6da3a5650c81f81
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both halves split face down. Check the small bore and thin wall.
+makerworld:
+  design_type: Original
+  model_name: OOBB wall wire shorteners
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB wall wire shorteners · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB wall wire shorteners · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB wall wire shorteners · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB wall wire shorteners · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB wall wire shorteners · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB wall wire shorteners · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB wall wire shorteners · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_8.3mf
+    name: OOBB wall wire shorteners · 64–72
+    description: Catalogue plates 64–72. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_9.3mf
+    name: OOBB wall wire shorteners · 73–81
+    description: Catalogue plates 73–81. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_10.3mf
+    name: OOBB wall wire shorteners · 82–90
+    description: Catalogue plates 82–90. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_11.3mf
+    name: OOBB wall wire shorteners · 91–99
+    description: Catalogue plates 91–99. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_12.3mf
+    name: OOBB wall wire shorteners · 100–108
+    description: Catalogue plates 100–108. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_13.3mf
+    name: OOBB wall wire shorteners · 109–117
+    description: Catalogue plates 109–117. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_14.3mf
+    name: OOBB wall wire shorteners · 118–126
+    description: Catalogue plates 118–126. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_15.3mf
+    name: OOBB wall wire shorteners · 127–135
+    description: Catalogue plates 127–135. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_16.3mf
+    name: OOBB wall wire shorteners · 136–144
+    description: Catalogue plates 136–144. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_17.3mf
+    name: OOBB wall wire shorteners · 145–147
+    description: Catalogue plates 145–147. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Choose one case pair, spacer frame or split insert per plate.
+slice_validation:
+- file: working.3mf
+  sha256: 2839945a98f18071a47450afa46f4f750a2de32ff96c72c45ff30ad19277bf7e
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27564929
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27620523
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27799830
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27616557
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27450155
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27730028
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3084009
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3100750
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3209241
+    warnings: ''
+    pause_after_mm: []
+- file: working_2.3mf
+  sha256: 5ef7023fec504e8cf06add5848dc403bda72386c8f46f33a9e10950f7756ff75
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3084929
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3101779
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3271284
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6079267
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6095615
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6241256
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6076686
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6100890
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6261535
+    warnings: ''
+    pause_after_mm: []
+- file: working_3.3mf
+  sha256: eb288b60477c7bce75736ff122a6fe860cb350ebdd8bbf6bea79c34de7eb85e0
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14019745
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14022507
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14187127
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 13984650
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14045165
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14221509
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35746193
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35776442
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35906530
+    warnings: ''
+    pause_after_mm: []
+- file: working_4.3mf
+  sha256: 78dfca4ad65495e39fed7b8e9dbbce777c47b309fa871e2d367a5acd0181e137
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35682993
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35817790
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 36462317
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3936703
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3924542
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4009801
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3940332
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3933603
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4249297
+    warnings: ''
+    pause_after_mm: []
+- file: working_5.3mf
+  sha256: a90ce86a4b95f2ac20c083928f092a1e09e915a751ff4f204458827b47196a99
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7856709
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7855615
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7970980
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7863178
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7859146
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8204027
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18237382
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18160760
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18327001
+    warnings: ''
+    pause_after_mm: []
+- file: working_6.3mf
+  sha256: 7b5946b9af8edc637f2f7a161386524fe5f03d5929d2a745da76be6ba2121925
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18208002
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18183600
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18563458
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 25379372
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 25390439
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 25528135
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 25355882
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 25384440
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 25505917
+    warnings: ''
+    pause_after_mm: []
+- file: working_7.3mf
+  sha256: 5e4ad7d8e4fe309df4d8fa4c92b3569770f71db6dcadbf38de0fabde2813828d
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2758811
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2728261
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2815881
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2758492
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2733823
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2867303
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5554038
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5545886
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5654772
+    warnings: ''
+    pause_after_mm: []
+- file: working_8.3mf
+  sha256: 7e58ac29a76c3579bda4f56b539a83ce5571233065fef17504265678e1c7193b
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5600050
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5534449
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5679296
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12898511
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12922300
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 13022295
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12909329
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12908424
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 13041886
+    warnings: ''
+    pause_after_mm: []
+- file: working_9.3mf
+  sha256: 3c6ed8bec88f3175149ccd008aff1012115ef95676a1bc48cdcba49803fb66df
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 33092230
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 33175350
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 33280642
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 33179328
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 33087995
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 33615330
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3545884
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3522038
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3577369
+    warnings: ''
+    pause_after_mm: []
+- file: working_10.3mf
+  sha256: 8c0d631c5a7b09e4f9b5274da9cf7846bb2256f45a2f79f77cd1fc2a3b1fa205
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3545513
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3509275
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3791847
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7193637
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7204548
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7262706
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7269054
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7163041
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7482224
+    warnings: ''
+    pause_after_mm: []
+- file: working_11.3mf
+  sha256: f70c02bea815e8a49edae8f4cc07915d7080c08cd1ff1cbe8b02dd1316d2eaa8
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16879171
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16800154
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16902047
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16884714
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16841793
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 17128737
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27555656
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27625150
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27668115
+    warnings: ''
+    pause_after_mm: []
+- file: working_12.3mf
+  sha256: 62d2b9cadc03c4bda9b9f72255771e41e3a735d7794a5bd15c8b8f04bc7e48ae
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27623685
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27562342
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 27713798
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3087772
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3096999
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3155336
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3081691
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3102310
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3210785
+    warnings: ''
+    pause_after_mm: []
+- file: working_13.3mf
+  sha256: aa30d356d8a3912341c7cb9175837f82cfeae0ee940aea3aa1778f653f971ca2
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6084585
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6100070
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6150458
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6083624
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6103242
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6201351
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14005246
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14039143
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14121504
+    warnings: ''
+    pause_after_mm: []
+- file: working_14.3mf
+  sha256: 792caa5e64b8979191faa630aeb1449ea471ee4da6cbf97fcccf3b402d85d094
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14013174
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14027327
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 14143097
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35978171
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35785010
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35905906
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35877805
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 35804137
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 36126861
+    warnings: ''
+    pause_after_mm: []
+- file: working_15.3mf
+  sha256: 46906ff306fe9f6f0a5ca22734957f1ee9dafffbbfb9b622ccc3685df06fea03
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3938611
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3938284
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3978674
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3937795
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3940649
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4132050
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7876184
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7851879
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7932158
+    warnings: ''
+    pause_after_mm: []
+- file: working_16.3mf
+  sha256: 49da402c29eef748fe16052f114640f792547a5e01bb87cb915dc93188aedd61
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7863177
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7860116
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8054321
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18202358
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18184265
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18214340
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18197800
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18171372
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18388853
+    warnings: ''
+    pause_after_mm: []
+- file: working_17.3mf
+  sha256: 3d42b66946c9fe3d9d3fb82c31cb75f6d31d936bdec67531c72b00b1ba9c599a
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 236341
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 232977
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 240946
+    warnings: ''
+    pause_after_mm: []

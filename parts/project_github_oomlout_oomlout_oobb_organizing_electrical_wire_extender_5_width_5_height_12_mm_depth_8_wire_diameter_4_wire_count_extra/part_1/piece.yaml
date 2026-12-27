@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra
+index: 1
+role: frame
+name: Spacer frame
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/5zncar_1
+  bip: https://oom.lt/bip/office_consider_property_squirrel_1
+  md5: https://oom.lt/md5/9985ea_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_12_mm_depth_8_wire_diameter_4_wire_count_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print one open spacer on its broad rim. Inspect the nut slots and side openings
+  for bridging.
+png_sha256: 56c51e2b4083b69b7deff096f2c43e04c02a5ebade3e73b6e611d819d7ab9291
+stl_sha256: 6544dd723d2452650d2c7060a3f03999acea4676ed3333001ffd8ec3e172af62
+scad_sha256: 39c1e1367a306823c384ebbc97f74b26d94011f50c45e306ac53d4c4ca7ba2f6

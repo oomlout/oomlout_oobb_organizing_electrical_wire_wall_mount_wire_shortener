@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_id_8_od_extra
+index: 2
+role: upper
+name: Upper half
+folder: part_2
+step: 2
+links:
+  a: https://oom.lt/a/830dsa_2
+  bip: https://oom.lt/bip/song_grain_bind_inject_2
+  md5: https://oom.lt/md5/cf2cb0_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_4_id_8_od_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both halves split face down. Check bridging in the bore. The two halves
+  need an external holder to stay together.
+png_sha256: 88919ecbeda99ca8089bd5f579359473448d8de969c0ce0767bfeef660b8b6c7
+stl_sha256: 3c11d4db38d73e595584ae88a5b846be874edc73bbca3acffe57de1d0596dad5
+scad_sha256: 82251a0c2f011f770a307cf5a57a7265206f82a6aa2644f879c5a1ab536d1398

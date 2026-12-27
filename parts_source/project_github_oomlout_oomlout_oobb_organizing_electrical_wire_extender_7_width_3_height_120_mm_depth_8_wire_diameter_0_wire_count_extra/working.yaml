@@ -1,0 +1,59 @@
+assembly_details:
+  hardware: {}
+  steps:
+  - action: Check the diagonal deep screw wells face the cover. Test fit a matching
+      end cap pair separately.
+    add:
+    - frame
+    title: Orient the frame
+classification: project
+color: oomlout_oobb_organizing_electrical_wire
+depth: 120
+description_extra: 8_wire_diameter_0_wire_count_extra
+description_main: extender_7_width_3_height_120_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 3
+manufacturer: ''
+name: extender
+oobb_details:
+  count: 0
+  depth: 120
+  diameter: 8
+  height: 3
+  kind: extender
+  printed_pieces:
+  - index: 1
+    name: Spacer frame
+    plate: 1
+    quantity: 1
+    role: frame
+    slot: 1
+    source: part_1/3dpr
+  width: 7
+part_number: ''
+size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: github
+taxonomy_3: oomlout
+taxonomy_4: oomlout_oobb_organizing_electrical_wire
+taxonomy_5: extender_7_width_3_height_120_mm_depth
+taxonomy_6: 8_wire_diameter_0_wire_count_extra
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 120
+type: github
+width: 7

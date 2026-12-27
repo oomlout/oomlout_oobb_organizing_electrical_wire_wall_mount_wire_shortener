@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Wall base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/21akbm_1",
+      "bip": "https://oom.lt/bip/crouch_horse_shallow_umbrella_1",
+      "md5": "https://oom.lt/md5/342dbb_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "7a8866279bb022ea51952e97c900370e61aa83977253425b850ddab9e4c3c588",
+    "stl_sha256": "252e930048d26f607aceb0dcd6261a0c809638375a6eee1709cbc165bb0fc292",
+    "scad_sha256": "d59bbc4d6fcb697c611a97885f6d708aff4ea2863238652ea5ff3e1ad1937304"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra",
+    "index": 2,
+    "role": "cover",
+    "name": "Cover",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/21akbm_2",
+      "bip": "https://oom.lt/bip/crouch_horse_shallow_umbrella_2",
+      "md5": "https://oom.lt/md5/342dbb_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_4_wire_count_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "674536a0f8c8d02adfffe706d55c9f6e4308ace80514ced2c55efcf1547b62d4",
+    "stl_sha256": "acf79aea7728058559fb5960d311023aca575b5ff15e0fc283d373f5599282b3",
+    "scad_sha256": "f2775714d23f84a07ae4076809baba789648d92767aee44ec12422be4e5aecee"
+  }
+]

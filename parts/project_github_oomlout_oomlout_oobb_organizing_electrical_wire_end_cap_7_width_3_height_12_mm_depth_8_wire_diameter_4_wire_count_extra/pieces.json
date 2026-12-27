@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Wall base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/3xpvss_1",
+      "bip": "https://oom.lt/bip/gossip_car_above_ankle_1",
+      "md5": "https://oom.lt/md5/64e448_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "3659c1c72ef409c663cbee7cc35c2237926d1e1e0bbda08473212efd18a4fdac",
+    "stl_sha256": "13c659e68fcd179fb43c9aff8cb5f8c3a5e04126f0c2e85904c22ca8e25467c3",
+    "scad_sha256": "f4b416391171f3174d7d8ea22c409c5d0e83587107809c076fa59a502c5eb380"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra",
+    "index": 2,
+    "role": "cover",
+    "name": "Cover",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/3xpvss_2",
+      "bip": "https://oom.lt/bip/gossip_car_above_ankle_2",
+      "md5": "https://oom.lt/md5/64e448_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_8_wire_diameter_4_wire_count_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "14216f2ed696c1759bd0ce269c348d0926bdd6c1362a3200c201a3a2196502fa",
+    "stl_sha256": "9ffd46543c94a2f2aed7070f79f9f201db1ece46d05f73e415e2b8487258eb9c",
+    "scad_sha256": "bc2e89fb2bfe58d05584843d120c8c541ae0a5be32fd1b987cd37e75f0334d4e"
+  }
+]

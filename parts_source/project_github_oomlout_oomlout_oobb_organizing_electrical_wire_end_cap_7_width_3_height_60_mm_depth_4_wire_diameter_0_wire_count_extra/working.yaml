@@ -1,0 +1,94 @@
+assembly_details:
+  hardware:
+    bolt:
+      name: M3 x 60 countersunk
+      quantity: 4
+      source: bolt60
+    nut:
+      name: M3 nut
+      quantity: 4
+      source: nut
+    wall:
+      name: Support screw (example)
+      quantity: 4
+      source: support
+  steps:
+  - action: Press four M3 nuts flush into the rear hex pockets. Hold them in place
+      as you turn the base over.
+    add:
+    - base
+    - nut
+    title: Load the rear pockets
+  - action: Pick fixings to suit the support. Use the four inner countersunk seats.
+      Seat each head flush so the cover can meet the rails.
+    add:
+    - wall
+    title: Fix the base
+  - action: Keep the seams clear. This blank pair has no external cable route. Lower
+      the cover with the cavity facing the base.
+    add:
+    - cover
+    title: Lower the cover
+  - action: Test the 60 mm screw reach first. Check thread engagement and rear clearance.
+      Start all four screws and tighten evenly.
+    add:
+    - bolt
+    title: Close the case
+classification: project
+color: oomlout_oobb_organizing_electrical_wire
+depth: 60
+description_extra: 4_wire_diameter_0_wire_count_extra
+description_main: end_cap_7_width_3_height_60_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 3
+manufacturer: ''
+name: end_cap
+oobb_details:
+  count: 0
+  depth: 60
+  diameter: 4
+  height: 3
+  kind: end_cap
+  printed_pieces:
+  - index: 1
+    name: Wall base
+    plate: 1
+    quantity: 1
+    role: base
+    slot: 1
+    source: part_1/3dpr
+  - index: 2
+    name: Cover
+    plate: 1
+    quantity: 1
+    role: cover
+    slot: 1
+    source: part_2/3dpr
+  width: 7
+part_number: ''
+size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: github
+taxonomy_3: oomlout
+taxonomy_4: oomlout_oobb_organizing_electrical_wire
+taxonomy_5: end_cap_7_width_3_height_60_mm_depth
+taxonomy_6: 4_wire_diameter_0_wire_count_extra
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 60
+type: github
+width: 7

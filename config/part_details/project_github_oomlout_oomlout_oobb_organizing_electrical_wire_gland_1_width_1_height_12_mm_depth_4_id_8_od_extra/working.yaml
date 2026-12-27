@@ -1,0 +1,17 @@
+kind: gland
+width: 1
+height: 1
+depth: 12
+diameter: 4
+outside: 8
+printed_pieces:
+- index: 1
+  role: lower
+  quantity: 1
+  slot: 1
+  plate: 1
+- index: 2
+  role: upper
+  quantity: 1
+  slot: 1
+  plate: 1

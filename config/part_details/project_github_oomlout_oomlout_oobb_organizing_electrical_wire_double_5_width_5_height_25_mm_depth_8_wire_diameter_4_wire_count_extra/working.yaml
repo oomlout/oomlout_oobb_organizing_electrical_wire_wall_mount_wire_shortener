@@ -1,0 +1,12 @@
+kind: double
+width: 5
+height: 5
+depth: 25
+diameter: 8
+count: 4
+printed_pieces:
+- index: 1
+  role: frame
+  quantity: 1
+  slot: 1
+  plate: 1

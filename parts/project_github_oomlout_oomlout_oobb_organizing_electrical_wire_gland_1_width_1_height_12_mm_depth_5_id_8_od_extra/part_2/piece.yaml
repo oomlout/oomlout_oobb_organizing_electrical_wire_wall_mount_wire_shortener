@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_5_id_8_od_extra
+index: 2
+role: upper
+name: Upper half
+folder: part_2
+step: 2
+links:
+  a: https://oom.lt/a/2232gj_2
+  bip: https://oom.lt/bip/cruise_utility_day_fatal_2
+  md5: https://oom.lt/md5/34be08_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_12_mm_depth_5_id_8_od_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both halves split face down. Check bridging in the bore. The two halves
+  need an external holder to stay together.
+png_sha256: a19c791af522b6a0e98f8b8cd13502ed679e3f534e6ea8b1017a6a804706fb67
+stl_sha256: b7c93cae1336e4f59e9409a437d6a0178859dd614a02ac0db6da3a5650c81f81
+scad_sha256: fa5f2fcc2ae0cbc34ea26523e460b2311f7ecf948a20156e43aab91cfc399e0b

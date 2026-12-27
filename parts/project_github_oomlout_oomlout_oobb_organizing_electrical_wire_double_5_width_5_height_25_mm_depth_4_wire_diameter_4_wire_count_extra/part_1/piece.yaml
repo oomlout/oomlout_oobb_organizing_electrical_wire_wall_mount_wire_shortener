@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra
+index: 1
+role: frame
+name: Spacer frame
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/19gizu_1
+  bip: https://oom.lt/bip/cake_trap_slice_metal_1
+  md5: https://oom.lt/md5/205ceb_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_5_width_5_height_25_mm_depth_4_wire_diameter_4_wire_count_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print one open spacer on its broad rim. Inspect the nut slots and side openings
+  for bridging.
+png_sha256: c346f9a0406db891be290d36ef27a82cfbfb0ca9db6577d862aacd8d513462d0
+stl_sha256: f87b5d71176ce3932f87e722ee01e13893e43042f8ec35482acfe5c4b1704eb3
+scad_sha256: cb70bd54d8c0d59d0d679a456c22aa9e688f19c01af3dfc35ee4f7ea2349c665

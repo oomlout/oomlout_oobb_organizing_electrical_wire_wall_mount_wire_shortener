@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+index: 1
+role: base
+name: Wall base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/6jtrhg_1
+  bip: https://oom.lt/bip/pony_bread_fatal_tank_1
+  md5: https://oom.lt/md5/a7e36d_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both cavities up. Clear the nut pockets and screw passages. Test screw
+  reach before mounting.
+png_sha256: dd953bab71cdfd0612d883c10090fd493858671b3c153dcb4271e34a709615c4
+stl_sha256: 118c9b375153171a39831dd1f4cb0fb62b5d30d78aff392780f9efc60cb8646b
+scad_sha256: 15c0110110f0889498fcde19ec08858bb43154d1f2404c73d904ab928043c887

@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/922b7k_2
+  bip: https://oom.lt/bip/trial_another_skate_ritual_2
+  md5: https://oom.lt/md5/e82133_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both cavities up. Clear the nut pockets and screw passages. Test screw
+  reach before mounting.
+png_sha256: 481d7296e9a07fe0db3a066439d578d09380f6e25a7b85ff555fc95980813416
+stl_sha256: 4288821d05bd376fe6ef045c9e545ab983530fed67ab3e1eaebf5c32ce5c3c57
+scad_sha256: 52614e4bf6950789e836bdc9c11905a09e8fb282bd7195db14fbb818cf922725

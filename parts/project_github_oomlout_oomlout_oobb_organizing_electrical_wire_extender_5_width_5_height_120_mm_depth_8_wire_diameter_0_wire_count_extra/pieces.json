@@ -1,0 +1,23 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra",
+    "index": 1,
+    "role": "frame",
+    "name": "Spacer frame",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/74t2wk_1",
+      "bip": "https://oom.lt/bip/replace_oil_cattle_enemy_1",
+      "md5": "https://oom.lt/md5/b6d338_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_5_width_5_height_120_mm_depth_8_wire_diameter_0_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print one open spacer on its broad rim. Inspect the nut slots and side openings for bridging.",
+    "png_sha256": "514483f2cc60af9e44bd59a2a0d56e174358b04bb078a35f60dcea30c0642959",
+    "stl_sha256": "12bba85ff8be472b894ab0bdf581fafe5e07a5301ec3f1577c96c1a111b461a5",
+    "scad_sha256": "bd118aef5f4dabc842941045d90582deeb5bbd06acad1177c1a054c12d1c957c"
+  }
+]

@@ -1,0 +1,59 @@
+project: Case 7 x 3 / 25 mm / blank / 8 mm
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 65e462d43bd90024aed8fbdea25d0ee14032bae858aee061109486fafd5e1b10
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Case 7 x 3 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - e4d04ee4a10f026598822e55734a06d597756bda60ffc9ce47869d3f3903eda3
+    - 503d41d9e0696d8487890dd4e0977b16a9029c80e71212aefd3a32ad93a0fcbd
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 65e462d43bd90024aed8fbdea25d0ee14032bae858aee061109486fafd5e1b10
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7268458
+    warnings: ''
+    pause_after_mm: []

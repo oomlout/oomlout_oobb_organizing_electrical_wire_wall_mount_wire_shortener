@@ -1,0 +1,17 @@
+kind: end_cap
+width: 7
+height: 3
+depth: 120
+diameter: 4
+count: 1
+printed_pieces:
+- index: 1
+  role: base
+  quantity: 1
+  slot: 1
+  plate: 1
+- index: 2
+  role: cover
+  quantity: 1
+  slot: 1
+  plate: 1

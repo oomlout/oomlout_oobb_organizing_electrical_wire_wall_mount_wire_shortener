@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra
+index: 1
+role: base
+name: Wall base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/922b7k_1
+  bip: https://oom.lt/bip/trial_another_skate_ritual_1
+  md5: https://oom.lt/md5/e82133_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_12_mm_depth_4_wire_diameter_1_wire_count_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both cavities up. Clear the nut pockets and screw passages. Test screw
+  reach before mounting.
+png_sha256: 49db69eafee72497f50a0636c39147215b6dc0551704237b0e98b3e5f848cea8
+stl_sha256: d3e429c050746b7cfcd1e8441c1c9b46b10f744ee1cca529ccfdc26977abbe2c
+scad_sha256: 80ed010861405baf4bc2871d23b949157ac3f1b4d1058bc0a03bbf423e4d5dd8

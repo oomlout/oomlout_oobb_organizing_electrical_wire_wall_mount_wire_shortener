@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Wall base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/66wyle_1",
+      "bip": "https://oom.lt/bip/pact_napkin_dust_profit_1",
+      "md5": "https://oom.lt/md5/9eb25d_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "4bba1daa43139b1fd5554da1ff68556d089b29c08ff7add51568e6b39c1a663f",
+    "stl_sha256": "e5af3074cf75ff6196c16ccbf4a0fc365c14ea954490d500dbedc1ad010fb80b",
+    "scad_sha256": "fecc95343abe5a536a62ea2080f700b813d9dff4054bfe66b3fea027f100c997"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra",
+    "index": 2,
+    "role": "cover",
+    "name": "Cover",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/66wyle_2",
+      "bip": "https://oom.lt/bip/pact_napkin_dust_profit_2",
+      "md5": "https://oom.lt/md5/9eb25d_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_0_wire_count_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "9f33a6c29ad7a0e53ce8a9b481e242afbe85d36793a8f3373093758cf32458be",
+    "stl_sha256": "8477d96e2a04dfa6624d4290188fdc15b2e7ab2d41d6328c906f29600f39abf0",
+    "scad_sha256": "1fe0c5afdf03c172ede9beb4b7fbb20390d4ab6499717624e6935367e03f6270"
+  }
+]

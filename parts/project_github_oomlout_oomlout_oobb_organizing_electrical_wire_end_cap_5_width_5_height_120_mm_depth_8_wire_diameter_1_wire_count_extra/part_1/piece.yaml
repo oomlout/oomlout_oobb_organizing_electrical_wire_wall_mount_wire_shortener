@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra
+index: 1
+role: base
+name: Wall base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/v314fe_1
+  bip: https://oom.lt/bip/bike_angle_auto_dolphin_1
+  md5: https://oom.lt/md5/162118_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_1_wire_count_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both cavities up. Clear the nut pockets and screw passages. Test screw
+  reach before mounting.
+png_sha256: ca284ca84247dc89edd1685f34f4a5a798368ee1436275d298389ac920d3b4f2
+stl_sha256: 8b40a00c50dcd2c3c603d68244651e3efbfd2cb4f60f0507b361b6a7c4521868
+scad_sha256: baba070230cc1cb70fa339fc5af78b2fc9ba0d1db06555b573295f479288fefc

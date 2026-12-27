@@ -1,0 +1,59 @@
+project: Case 5 x 5 / 60 mm / pattern 1 / 4 mm
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 8b9c090d4e13fec4687714acc1a0242f2c50072b3c6f6b925e8c43040080085c
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra
+    name: Case 5 x 5 / 60 mm / pattern 1 / 4 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_4_wire_diameter_1_wire_count_extra/part_2/3dpr.stl
+    source_sha256:
+    - 5886618ca8dba76c64ffdcd09078f8e5165cc55e7e1e8762eb51223a041e562c
+    - 5350220033050be5d945cd97d666a48f23ffa6febf3bc8b87c22eda9c34c97a1
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print both cavities up.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 8b9c090d4e13fec4687714acc1a0242f2c50072b3c6f6b925e8c43040080085c
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 12921450
+    warnings: ''
+    pause_after_mm: []

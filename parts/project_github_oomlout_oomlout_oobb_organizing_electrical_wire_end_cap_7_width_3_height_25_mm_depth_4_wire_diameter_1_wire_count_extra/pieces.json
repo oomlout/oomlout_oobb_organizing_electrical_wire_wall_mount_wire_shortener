@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Wall base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/h6usqv_1",
+      "bip": "https://oom.lt/bip/around_tray_decrease_narrow_1",
+      "md5": "https://oom.lt/md5/0c3cf4_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "33a1dd6104f8e465bf4bf6fed07cfdaa9c6ce87ad1be07de3bb79a6164bd4ae6",
+    "stl_sha256": "c9a12e31808c90e7f0e0576ab1ff58a96ea38c7d5269cbc1488109a9b1be3528",
+    "scad_sha256": "c56ec59aaad7a8bf2aafbb62f6af3830be9ee18fa161a7065a2a08a35de23373"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra",
+    "index": 2,
+    "role": "cover",
+    "name": "Cover",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/h6usqv_2",
+      "bip": "https://oom.lt/bip/around_tray_decrease_narrow_2",
+      "md5": "https://oom.lt/md5/0c3cf4_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_25_mm_depth_4_wire_diameter_1_wire_count_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "ac33911348526174ea1f11c4ee7215fc97cca49db27febdd2feedf86ffb69ef2",
+    "stl_sha256": "b91aaca0b50a3650dd0c6f0d1182059a38e81463d09675eee73a04191f6634f4",
+    "scad_sha256": "cbaaa001219f7237677aa09449ed3adef77521e205a863d4dc77b49462eea094"
+  }
+]

@@ -1,0 +1,12 @@
+kind: extender
+width: 5
+height: 5
+depth: 120
+diameter: 4
+count: 0
+printed_pieces:
+- index: 1
+  role: frame
+  quantity: 1
+  slot: 1
+  plate: 1

@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/6jtrhg_2
+  bip: https://oom.lt/bip/pony_bread_fatal_tank_2
+  md5: https://oom.lt/md5/a7e36d_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_120_mm_depth_8_wire_diameter_4_wire_count_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both cavities up. Clear the nut pockets and screw passages. Test screw
+  reach before mounting.
+png_sha256: 0e8cd8baa2783096fc29bf765cfdc56a25fb65294cb21a9c93f330778389de5e
+stl_sha256: c62bd37bf6111b607df0fd6fcfbd951638b8f373441b5b07c982fd69c27b72a4
+scad_sha256: 99677c42f947e0ce976644aece549120a258f838acc06380bff405bb5517fa1e

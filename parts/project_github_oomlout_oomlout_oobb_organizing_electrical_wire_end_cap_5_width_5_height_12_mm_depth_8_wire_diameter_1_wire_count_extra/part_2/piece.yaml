@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/86jeeo_2
+  bip: https://oom.lt/bip/spider_laundry_private_grid_2
+  md5: https://oom.lt/md5/d1afb6_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_12_mm_depth_8_wire_diameter_1_wire_count_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both cavities up. Clear the nut pockets and screw passages. Test screw
+  reach before mounting.
+png_sha256: 96edb25321abfa72b136df5c2a61d4c12305165bca75bdccf5f4ad2175a35b13
+stl_sha256: 16a167d55e486f16ec3493318761b7b56d693803fec39934e930b3f6717bfcfe
+scad_sha256: 541bc8860a0f1a7390ee2e1d59f7a3d6a927e4d83d6061e76b12991f98a84021

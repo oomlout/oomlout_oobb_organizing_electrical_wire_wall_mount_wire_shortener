@@ -1,7 +1,55 @@
+assembly_details:
+    hardware: {}
+    steps:
+    -   action: Check the diagonal deep screw wells face the cover. Test fit a matching
+            end cap pair separately.
+        add:
+        - frame
+        title: Orient the frame
+bip_39_2_word_array:
+- nominee
+- cereal
+bip_39_2_word_no_space: nomineecereal
+bip_39_2_word_space: nominee cereal
+bip_39_2_word_underscore: nominee_cereal
+bip_39_3_word_array:
+- nominee
+- cereal
+- bacon
+bip_39_3_word_no_space: nomineecerealbacon
+bip_39_3_word_space: nominee cereal bacon
+bip_39_3_word_underscore: nominee_cereal_bacon
+bip_39_4_word_array:
+- nominee
+- cereal
+- bacon
+- penalty
+bip_39_4_word_no_space: nomineecerealbaconpenalty
+bip_39_4_word_space: nominee cereal bacon penalty
+bip_39_4_word_underscore: nominee_cereal_bacon_penalty
+bip_39_full_array:
+- nominee
+- cereal
+- bacon
+- penalty
+- aware
+- feel
+- people
+- kitten
+- caution
+- hour
+- forum
+- summer
+bip_39_full_no_space: nomineecerealbaconpenaltyawarefeelpeoplekittencautionhourforumsummer
+bip_39_full_space: nominee cereal bacon penalty aware feel people kitten caution hour
+    forum summer
+bip_39_full_underscore: nominee_cereal_bacon_penalty_aware_feel_people_kitten_caution_hour_forum_summer
 classification: project
 color: oomlout_oobb_organizing_electrical_wire
+depth: 60
 description_extra: 8_wire_diameter_1_wire_count_extra
 description_main: double_7_width_3_height_60_mm_depth
+directory: parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
 full_rotations:
 - 0
 - 0
@@ -10,35 +58,158 @@ full_shift:
 - 0
 - 0
 - 0
+height: 3
 id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+id_no_class: github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+id_no_size: oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+id_no_type: oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
 id_oobb: oobb_part_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
-kwargs:
-  extra: 8_wire_diameter_1_wire_count
-  filter: ''
-  height: 3
-  modes:
-  - 3dpr
-  navigation: true
-  oomp_classification: project
-  oomp_color: oomlout_oobb_organizing_electrical_wire
-  oomp_description_extra: 8_wire_diameter_1_wire_count_extra
-  oomp_description_main: double_7_width_3_height_60_mm_depth
-  oomp_manufacturer: ''
-  oomp_mode: project
-  oomp_part_number: ''
-  oomp_run: true
-  oomp_size: oomlout
-  oomp_type: github
-  overwrite: true
-  thickness: 60
-  typ: all
-  type: oomlout_oobb_organizing_electrical_wire_double
-  width: 7
-  wire_count: 1
-  wire_diameter: 8
+link_github: https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+link_main: https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
+link_redirect: https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
 manufacturer: ''
-name: double
+md5: 95e4b045514104a9a8b3da24adc96eec
+md5_10: 95e4b04551
+md5_10_upper: 95E4B04551
+md5_5: 95e4b
+md5_5_upper: 95E4B
+md5_6: 95e4b0
+md5_6_alpha: 5ujsgi
+md5_6_alpha_legacy: 5ujsg
+md5_6_alpha_upper: 5UJSGI
+md5_6_upper: 95E4B0
+name: Project Github Oomlout Oomlout Oobb Organizing Electrical Wire Double 7 Width
+    3 Height 60 Mm Depth 8 Wire Diameter 1 Wire Count Extra
+name_no_class: Github Oomlout Oomlout Oobb Organizing Electrical Wire Double 7 Width
+    3 Height 60 Mm Depth 8 Wire Diameter 1 Wire Count Extra
+name_no_size: Oobb Organizing Electrical Wire Double 7 Width 3 Height 60 Mm Depth
+    8 Wire Diameter 1 Wire Count Extra
+name_no_type: Oomlout Oomlout Oobb Organizing Electrical Wire Double 7 Width 3 Height
+    60 Mm Depth 8 Wire Diameter 1 Wire Count Extra
+name_proper: Double 7 x 3 / 60 mm / pattern 1 / 8 mm
+name_space: project github oomlout oomlout oobb organizing electrical wire double
+    7 width 3 height 60 mm depth 8 wire diameter 1 wire count extra
+name_upper: PROJECT GITHUB OOMLOUT OOMLOUT OOBB ORGANIZING ELECTRICAL WIRE DOUBLE
+    7 WIDTH 3 HEIGHT 60 MM DEPTH 8 WIRE DIAMETER 1 WIRE COUNT EXTRA
+oobb_details:
+    count: 1
+    depth: 60
+    diameter: 8
+    height: 3
+    kind: double
+    printed_pieces:
+    -   index: 1
+        name: Spacer frame
+        plate: 1
+        quantity: 1
+        role: frame
+        slot: 1
+        source: part_1/3dpr
+    width: 7
+oomp_key: oomp_project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra
 part_number: ''
-project_name: C:\gh\oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener
+project_name: oomlout_oobb_organizing_electrical_wire_wall_mount_wire_shortener
 size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Project
+taxonomy_1_first_letter: p
+taxonomy_1_first_letter_upper: P
+taxonomy_1_length_1: p
+taxonomy_1_length_2: pr
+taxonomy_1_length_3: pro
+taxonomy_1_length_4: proj
+taxonomy_1_length_5: proje
+taxonomy_1_upper: PROJECT
+taxonomy_1_upper_length_1: P
+taxonomy_1_upper_length_2: PR
+taxonomy_1_upper_length_3: PRO
+taxonomy_1_upper_length_4: PROJ
+taxonomy_1_upper_length_5: PROJE
+taxonomy_2: github
+taxonomy_2_capital: Github
+taxonomy_2_first_letter: g
+taxonomy_2_first_letter_upper: G
+taxonomy_2_length_1: g
+taxonomy_2_length_2: gi
+taxonomy_2_length_3: git
+taxonomy_2_length_4: gith
+taxonomy_2_length_5: githu
+taxonomy_2_upper: GITHUB
+taxonomy_2_upper_length_1: G
+taxonomy_2_upper_length_2: GI
+taxonomy_2_upper_length_3: GIT
+taxonomy_2_upper_length_4: GITH
+taxonomy_2_upper_length_5: GITHU
+taxonomy_3: oomlout
+taxonomy_3_capital: Oomlout
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: oo
+taxonomy_3_length_3: oom
+taxonomy_3_length_4: ooml
+taxonomy_3_length_5: oomlo
+taxonomy_3_upper: OOMLOUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OO
+taxonomy_3_upper_length_3: OOM
+taxonomy_3_upper_length_4: OOML
+taxonomy_3_upper_length_5: OOMLO
+taxonomy_4: oomlout_oobb_organizing_electrical_wire
+taxonomy_4_capital: Oomlout Oobb Organizing Electrical Wire
+taxonomy_4_first_letter: o
+taxonomy_4_first_letter_upper: O
+taxonomy_4_length_1: o
+taxonomy_4_length_2: oo
+taxonomy_4_length_3: oom
+taxonomy_4_length_4: ooml
+taxonomy_4_length_5: oomlo
+taxonomy_4_upper: OOMLOUT_OOBB_ORGANIZING_ELECTRICAL_WIRE
+taxonomy_4_upper_length_1: O
+taxonomy_4_upper_length_2: OO
+taxonomy_4_upper_length_3: OOM
+taxonomy_4_upper_length_4: OOML
+taxonomy_4_upper_length_5: OOMLO
+taxonomy_5: double_7_width_3_height_60_mm_depth
+taxonomy_5_capital: Double 7 Width 3 Height 60 mm Depth
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: do
+taxonomy_5_length_3: dou
+taxonomy_5_length_4: doub
+taxonomy_5_length_5: doubl
+taxonomy_5_upper: DOUBLE_7_WIDTH_3_HEIGHT_60_MM_DEPTH
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DO
+taxonomy_5_upper_length_3: DOU
+taxonomy_5_upper_length_4: DOUB
+taxonomy_5_upper_length_5: DOUBL
+taxonomy_6: 8_wire_diameter_1_wire_count_extra
+taxonomy_6_capital: 8 Wire Diameter 1 Wire Count Extra
+taxonomy_6_first_letter: '8'
+taxonomy_6_first_letter_upper: '8'
+taxonomy_6_length_1: '8'
+taxonomy_6_length_2: '8_'
+taxonomy_6_length_3: 8_w
+taxonomy_6_length_4: 8_wi
+taxonomy_6_length_5: 8_wir
+taxonomy_6_upper: 8_WIRE_DIAMETER_1_WIRE_COUNT_EXTRA
+taxonomy_6_upper_length_1: '8'
+taxonomy_6_upper_length_2: '8_'
+taxonomy_6_upper_length_3: 8_W
+taxonomy_6_upper_length_4: 8_WI
+taxonomy_6_upper_length_5: 8_WIR
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 60
 type: github
+url_chat: ''
+width: 7

@@ -1,0 +1,23 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra",
+    "index": 1,
+    "role": "frame",
+    "name": "Spacer frame",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/8mv3wh_1",
+      "bip": "https://oom.lt/bip/tail_jewel_canvas_run_1",
+      "md5": "https://oom.lt/md5/dd4efc_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_1_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print one open spacer on its broad rim. Inspect the nut slots and side openings for bridging.",
+    "png_sha256": "cfa5906516ec7cf1bcc79c1044482a193fb90b9dcc9d9e174a49afc439873223",
+    "stl_sha256": "a47a43c7f6d63c873d09d7648457191c345619c1a11fe6a7172ce6402bba7945",
+    "scad_sha256": "e6564e70eb750251a7bcb24a1ba1feb732def738c585fb7a7a9ff7eca2ee42b1"
+  }
+]

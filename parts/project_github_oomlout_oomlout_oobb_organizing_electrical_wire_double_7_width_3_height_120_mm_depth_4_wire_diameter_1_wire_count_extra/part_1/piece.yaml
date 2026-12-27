@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra
+index: 1
+role: frame
+name: Spacer frame
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/50gnmc_1
+  bip: https://oom.lt/bip/lesson_skin_result_equal_1
+  md5: https://oom.lt/md5/807952_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_double_7_width_3_height_120_mm_depth_4_wire_diameter_1_wire_count_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print one open spacer on its broad rim. Inspect the nut slots and side openings
+  for bridging.
+png_sha256: f34f9ec961224eeef7ee1e519478ac5a8f0ddf08c94ed104a1c010b44cb45269
+stl_sha256: 7a27de1a115bfe48e03e13838666d639af95e712e431623798ed06115fe49f19
+scad_sha256: b3c96f0d06f5c2dff2e219d7495df0359a273d67427cc030382ddeb0cf2bb59d

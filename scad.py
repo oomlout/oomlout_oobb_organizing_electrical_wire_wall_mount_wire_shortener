@@ -7,7 +7,8 @@ import os
 import scad_help
 
 def main(**kwargs):
-    make_scad(**kwargs)
+    from working_scad import main as generate
+    generate(**kwargs)
 
 def make_scad(**kwargs):
     parts = []

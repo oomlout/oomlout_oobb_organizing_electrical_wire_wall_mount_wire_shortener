@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Wall base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/5fqkch_1",
+      "bip": "https://oom.lt/bip/mercy_size_attend_famous_1",
+      "md5": "https://oom.lt/md5/8b593c_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "e8d66806532bceef310f3032452d4149970e0c5f11b4345de9fc92a5a6c4840a",
+    "stl_sha256": "477043eee8bed1da3e7ecae019d734988eec2fcba661253918aa4ae1b7e0a8d0",
+    "scad_sha256": "6a0841763725a4d4cb2731aacc81278fa011ceeb0156a76fb5f2fa73e79a46e2"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra",
+    "index": 2,
+    "role": "cover",
+    "name": "Cover",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/5fqkch_2",
+      "bip": "https://oom.lt/bip/mercy_size_attend_famous_2",
+      "md5": "https://oom.lt/md5/8b593c_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_5_width_5_height_60_mm_depth_8_wire_diameter_4_wire_count_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "5f870676ae8249b716c769343cde825ad37b8df9b831f6d724f94ec211932301",
+    "stl_sha256": "fb7b17ca9b0966314e22ab585f182bfe9fc6ce3090bfe51d2e379c6a9cb839f8",
+    "scad_sha256": "d525668a49819d630fc33939f13eb44e84ca003d6d375ebe03eb481752474915"
+  }
+]

@@ -1,0 +1,12 @@
+kind: extender
+width: 7
+height: 3
+depth: 25
+diameter: 4
+count: 1
+printed_pieces:
+- index: 1
+  role: frame
+  quantity: 1
+  slot: 1
+  plate: 1

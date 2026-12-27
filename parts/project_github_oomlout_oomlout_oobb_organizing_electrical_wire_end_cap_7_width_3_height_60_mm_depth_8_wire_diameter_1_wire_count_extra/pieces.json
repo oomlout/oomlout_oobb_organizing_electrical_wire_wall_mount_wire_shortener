@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Wall base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/4f1dgf_1",
+      "bip": "https://oom.lt/bip/illness_shield_approve_cave_1",
+      "md5": "https://oom.lt/md5/7138b4_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "92348d944f23be110da53e5aef6a64305e8ab329f6080f43f7a4e707558ef951",
+    "stl_sha256": "2ed4b15fced577008f7f8f0b52bd6060a54ffe0dfdfbc7bd03dcce95717d526e",
+    "scad_sha256": "b7651785ca6fbe924d0965e75baa1c2b5a845b40c2b42d2577269a9b49856f38"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra",
+    "index": 2,
+    "role": "cover",
+    "name": "Cover",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/4f1dgf_2",
+      "bip": "https://oom.lt/bip/illness_shield_approve_cave_2",
+      "md5": "https://oom.lt/md5/7138b4_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_end_cap_7_width_3_height_60_mm_depth_8_wire_diameter_1_wire_count_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both cavities up. Clear the nut pockets and screw passages. Test screw reach before mounting.",
+    "png_sha256": "01f93a4d8ad40a255eeb92c1115cd0bfdc56413f56b2683a7bfb5d6fd2b6192b",
+    "stl_sha256": "f6fb15fe3093b6b6834b7069c63154fe0eb183a58f149356165441cbe62473e9",
+    "scad_sha256": "8f3f357d82d02791e16ad79e3379d36f3183e8c2e3507dbe3fac360c5e229e3f"
+  }
+]

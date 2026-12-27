@@ -1,0 +1,55 @@
+project: Extender 7 x 3 / 25 mm / blank / 8 mm
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 5b88e9561a6c718514c5a01b2a05fa4be3c298171263906bc149403b3ba61229
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra
+    name: Extender 7 x 3 / 25 mm / blank / 8 mm
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_extender_7_width_3_height_25_mm_depth_8_wire_diameter_0_wire_count_extra/part_1/3dpr.stl
+    source_sha256:
+    - fb7e8fc132edf605fa830305bb9cda93a5184b7a04b12035c658865dc372ad0c
+    objects:
+    - name: Spacer frame
+      filament: 1
+    printed_pieces: 1
+    notes: Print the frame on its broad rim. Check overhangs.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 5b88e9561a6c718514c5a01b2a05fa4be3c298171263906bc149403b3ba61229
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7863177
+    warnings: ''
+    pause_after_mm: []

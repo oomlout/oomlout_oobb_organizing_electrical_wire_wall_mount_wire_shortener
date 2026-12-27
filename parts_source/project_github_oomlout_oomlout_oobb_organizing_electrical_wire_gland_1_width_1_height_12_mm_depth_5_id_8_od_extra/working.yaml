@@ -1,0 +1,71 @@
+assembly_details:
+  hardware: {}
+  steps:
+  - action: Set the first half groove up. Rest the cable along the channel. Leave
+      the flat split faces clear.
+    add:
+    - lower
+    title: Seat the cable
+  - action: Align the two tongues and both collars. Close around the cable and test
+      the barrel in an 8 mm case entry before fixing the cover.
+    add:
+    - upper
+    title: Match the flanges
+classification: project
+color: oomlout_oobb_organizing_electrical_wire
+depth: 12
+description_extra: 5_id_8_od_extra
+description_main: gland_1_width_1_height_12_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 1
+manufacturer: ''
+name: gland
+oobb_details:
+  depth: 12
+  diameter: 5
+  height: 1
+  kind: gland
+  outside: 8
+  printed_pieces:
+  - index: 1
+    name: Lower half
+    plate: 1
+    quantity: 1
+    role: lower
+    slot: 1
+    source: part_1/3dpr
+  - index: 2
+    name: Upper half
+    plate: 1
+    quantity: 1
+    role: upper
+    slot: 1
+    source: part_2/3dpr
+  width: 1
+part_number: ''
+size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: github
+taxonomy_3: oomlout
+taxonomy_4: oomlout_oobb_organizing_electrical_wire
+taxonomy_5: gland_1_width_1_height_12_mm_depth
+taxonomy_6: 5_id_8_od_extra
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 12
+type: github
+width: 1
